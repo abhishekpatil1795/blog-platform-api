@@ -1,4 +1,4 @@
-# Week 3 Blog Platform API
+#  Blog Platform API
 
 A complete REST API built with Node.js and Express. It includes JWT authentication, validated CRUD for posts, comments, likes, pagination, full-text-style search, tag filtering, security headers, rate limiting, and interactive Swagger documentation.
 
