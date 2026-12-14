@@ -4,9 +4,21 @@ A complete REST API built with Node.js and Express. It includes JWT authenticati
 
 ## Run locally
 
+If you already have a `.env` file, keep it and skip the copy step.
+
+### Bash
+
 ```bash
 npm install
-copy .env.example .env
+cp -n .env.example .env
+npm start
+```
+
+### PowerShell
+
+```powershell
+npm install
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 npm start
 ```
 
